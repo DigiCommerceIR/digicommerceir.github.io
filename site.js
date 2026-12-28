@@ -1,149 +1,115 @@
 const I18N = {
   fa: {
     dir: "rtl",
-    title: "DigiCommerce — افزونه همگام‌سازی هوشمند ووکامرس با دیجی‌کالا",
+    title: "DigiCommerce — افزونه اتصال ووکامرس به دیجی‌کالا",
     toggle: "EN",
-    nav_features: "قابلیت‌ها",
-    nav_workflow: "نحوه کار",
-    nav_security: "معماری و امنیت",
-    hero_pill: "نسخه ۳.۱ • افزونه اختصاصی ووکامرس • Digikala Open API",
-    hero_title: 'فروشگاه ووکامرس خود را <span>هوشمندانه</span> به دیجی‌کالا متصل کنید',
-    hero_desc:
-      "دیجی‌کامرس مدیریت قیمت‌گذاری، کنترل موجودی، تطبیق کالا و رصد فرصت‌های فروش در پنل فروشندگان دیجی‌کالا را مستقیماً از داخل پیشخوان وردپرس خودکار می‌کند — سریع، ایمن و بدون نیاز به دخالت دستی.",
-    cta_primary: "بررسی قابلیت‌ها",
-    cta_secondary: "توسعه توسط Majidygh",
-    chip_1: "PHP 8.1+",
-    chip_2: "سازگار با HPOS",
-    chip_3: "موجودی باینری ۰/۱",
-    chip_4: "RSA-4096",
-    panel_title: "نمای کلی موتور همگام‌سازی",
-    panel_status: "آماده اتصال",
-    row_1_label: "موتور قیمت‌گذاری",
-    row_1_val: "کف سود + کمیسیون + رُندسازی",
-    row_2_label: "کنترل موجودی",
-    row_2_val: "باینری ایمن (۰ یا ۱)",
-    row_3_label: "به‌روزرسانی تنوع‌ها",
-    row_3_val: "تک‌درخواست بهینه (Delta PUT)",
-    row_4_label: "مدیریت محدودیت API",
-    row_4_val: "پشتیبانی از Retry-After",
-    stat_1: "تمدید خودکار توکن",
-    stat_2: "حفاظت از موجودی واقعی",
-    stat_3: "صف خودکار Action Scheduler",
-    features_title: "امکانات کلیدی DigiCommerce",
+    nav_features: "امکانات",
+    nav_how: "روند کار",
+    nav_specs: "مشخصات",
+    hero_title: 'مدیریت فروش در دیجی‌کالا <span class="title-accent">ساده، دقیق و خودکار</span>',
+    hero_sub:
+      "افزونه‌ای اختصاصی برای فروشگاه‌های ووکامرس که قیمت‌گذاری، کنترل موجودی، تطبیق تنوع‌ها و رصد فرصت‌های فروش دیجی‌کالا را بدون کار دستی از پیشخوان وردپرس انجام می‌دهد.",
+    cta_primary: "آشنایی با امکانات",
+    cta_dev: "طراحی و توسعه توسط Majidygh",
+    mock_title: "وضعیت همگام‌سازی فروشگاه",
+    mock_state: "متصل",
+    m1_k: "کالاهای متصل به دیجی‌کالا",
+    m1_v: "تنوع رنگ و سایز",
+    m2_k: "قانون قیمت‌گذاری",
+    m2_v: "کف سود + کمیسیون",
+    m3_k: "موجودی ارسالی",
+    m3_v: "حالت ایمن ۰ یا ۱",
+    m4_k: "فرصت فروش جدید",
+    m4_v: "موجود در سایت • ناموجود در دیجی‌کالا",
+    features_title: "کارهایی که DigiCommerce برایتان انجام می‌دهد",
     features_sub:
-      "طراحی‌شده برای فروشگاه‌های فعال ووکامرس که می‌خواهند قیمت و موجودی را دقیق، سریع و با کمترین خطا در دیجی‌کالا مدیریت کنند.",
-    f1_title: "تطبیق هوشمند کالا و تنوع",
-    f1_desc:
-      "جستجو در کاتالوگ دیجی‌کالا بر اساس بارکد، SKU یا عنوان و اتصال دقیق تنوع‌های رنگ و سایز ووکامرس به کدهای DKPC بدون حدس‌زدن اشتباه.",
-    f2_title: "فرمول پیشرفته قیمت‌گذاری",
-    f2_desc:
-      "محاسبه خودکار حاشیه سود، کمیسیون دیجی‌کالا، هزینه بسته‌بندی، رُندسازی و سد امنیتی کف و سقف قیمت همراه با محافظ جهش ناگهانی.",
-    f3_title: "مدیریت موجودی باینری",
-    f3_desc:
-      "ارسال فقط ۰ یا ۱ به پنل دیجی‌کالا تا موجودی واقعی انبار شما محفوظ بماند و در صورت خطای محاسبه قیمت، اصلاح موجودی متوقف نشود.",
-    f4_title: "رادار فرصت‌های فروش",
-    f4_desc:
-      "شناسایی کالاهایی که در فروشگاه شما موجودند ولی در دیجی‌کالا ناموجود هستند تا با یک کلیک تنوع متناظر را بررسی و فعال کنید.",
-    f5_title: "همگام‌سازی لحظه‌ای و دوره‌ای",
-    f5_desc:
-      "به‌روزرسانی آنی هنگام تغییر قیمت یا ثبت سفارش در ووکامرس و صف هوشمند Action Scheduler برای کنترل نرخ درخواست‌ها.",
-    f6_title: "امنیت RSA-4096 و توکن خودکار",
-    f6_desc:
-      "رمزگشایی امن کدهای احراز هویت با کلید RSA-4096 و تمدید خودکار access_token هر ۵۰ دقیقه بدون نیاز به لاگین مجدد.",
-    workflow_title: "چرخه کار ساده در ۳ مرحله",
-    workflow_sub: "همه عملیات روزمره داخل یک پیشخوان خلوت و متمرکز انجام می‌شود.",
-    s1_title: "اتصال و تعیین قوانین",
-    s1_desc:
-      "کلیدهای API، دسته‌بندی‌های مجاز یا مسدود و حاشیه سود موردنظر را یک‌بار در تنظیمات مشخص کنید.",
-    s2_title: "تطبیق و کشف فرصت",
-    s2_desc:
-      "محصولات ووکامرس را به تنوع‌های دیجی‌کالا متصل کنید و از تب فرصت‌های فروش کالاهای آماده عرضه را ببینید.",
-    s3_title: "همگام‌سازی خودکار",
-    s3_desc:
-      "افزونه برای هر DKP تصویر تازه‌ای از قیمت رقبا می‌گیرد و فقط تغییرات واقعی را با کمترین درخواست ارسال می‌کند.",
-    sec_tag: "Proprietary Build",
-    sec_title: "معرفی عمومی — سورس‌کد خصوصی",
-    sec_desc:
-      "این صفحه صرفاً برای معرفی امکانات و معماری کلان افزونه DigiCommerce ایجاد شده است. سورس‌کد، کلیدهای امنیتی و منطق داخلی پلاگین به صورت خصوصی نگهداری می‌شوند و در این دامنه منتشر نمی‌شوند.",
+      "بدون شلوغی اضافه، متمرکز روی کارهای روزمره‌ای که واقعاً روی فروش و حاشیه سود اثر می‌گذارند.",
+    f1_t: "تطبیق سریع کالا و تنوع‌ها",
+    f1_d: "جستجو با بارکد، SKU یا نام محصول و اتصال دقیق تنوع‌های رنگ و سایز ووکامرس به کدهای DKPC.",
+    f2_t: "قیمت‌گذاری هوشمند و امن",
+    f2_d: "محاسبه کمیسیون، هزینه بسته‌بندی، رُندسازی و کنترل کف و سقف قیمت تا هیچ محصولی با ضرر ارسال نشود.",
+    f3_t: "موجودی باینری ۰ و ۱",
+    f3_d: "به جای نمایش موجودی واقعی انبار، فقط وضعیت موجود یا ناموجود ارسال می‌شود و خطای قیمت مانع تغییر موجودی نمی‌شود.",
+    f4_t: "کشف فرصت‌های فروش",
+    f4_d: "فهرست شفاف از کالاهایی که در فروشگاه شما موجودند اما در دیجی‌کالا ناموجود شده‌اند تا سریع فعالشان کنید.",
+    f5_t: "به‌روزرسانی لحظه‌ای و زمان‌بندی‌شده",
+    f5_d: "با تغییر قیمت یا ثبت سفارش جدید، تغییرات بلافاصله در صف قرار می‌گیرند و مطابق محدودیت API ارسال می‌شوند.",
+    f6_t: "احراز هویت RSA و تمدید خودکار توکن",
+    f6_d: "رمزگشایی امن کد ورود با کلید RSA-4096 و تمدید خودکار توکن هر ۵۰ دقیقه بدون قطع اتصال.",
+    how_title: "روند کار در سه قدم",
+    s1_t: "اتصال به پنل فروشندگان",
+    s1_d: "کلید API، دسته‌بندی‌های مجاز و حاشیه سود فروشگاه را در بخش تنظیمات وارد می‌کنید.",
+    s2_t: "اتصال محصولات و بررسی فرصت‌ها",
+    s2_d: "محصولات ووکامرس را به تنوع‌های متناظر دیجی‌کالا وصل کرده و کالاهای بدون رقیب را پیدا می‌کنید.",
+    s3_t: "همگام‌سازی پیوسته و بی‌دردسر",
+    s3_d: "افزونه تنها تغییرات واقعی قیمت و موجودی را با کمترین درخواست به دیجی‌کالا ارسال می‌کند.",
+    specs_title: "مشخصات فنی و وضعیت انتشار",
+    specs_desc:
+      "این صفحه فقط برای معرفی امکانات و آشنایی با معماری افزونه DigiCommerce راه‌اندازی شده است. سورس‌کد، کلیدهای امنیتی و تنظیمات داخلی پلاگین خصوصی هستند و روی این دامنه منتشر نمی‌شوند.",
+    specs_credit:
+      'طراحی و توسعه توسط <a href="https://github.com/Majidygh" target="_blank" rel="noopener">Majidygh</a>',
     sp1_k: "پلتفرم",
-    sp1_v: "WordPress 6.0+ / WooCommerce",
-    sp2_k: "معماری",
-    sp3_k: "اتصال رسمی",
-    sp4_k: "توسعه‌دهنده",
-    footer_rights: "طراحی و توسعه توسط Majidygh",
+    sp2_k: "محیط اجرا",
+    sp3_k: "اتصال",
+    sp4_k: "طراحی و توسعه",
+    footer_by: "طراحی و توسعه توسط Majidygh",
+    footer_gh: "گیت‌هاب Majidygh",
   },
   en: {
     dir: "ltr",
-    title: "DigiCommerce — Smart WooCommerce to Digikala Sync Plugin",
+    title: "DigiCommerce — WooCommerce to Digikala Sync Plugin",
     toggle: "فارسی",
     nav_features: "Features",
-    nav_workflow: "Workflow",
-    nav_security: "Security",
-    hero_pill: "v3.1 • Dedicated WooCommerce Plugin • Digikala Open API",
-    hero_title: 'Connect your WooCommerce store to Digikala <span>smartly</span>',
-    hero_desc:
-      "DigiCommerce automates pricing, inventory control, variant mapping, and sales opportunity discovery for Digikala sellers right inside WordPress — fast, safe, and hands-off.",
-    cta_primary: "Explore Features",
-    cta_secondary: "Built by Majidygh",
-    chip_1: "PHP 8.1+",
-    chip_2: "HPOS Ready",
-    chip_3: "Binary Stock 0/1",
-    chip_4: "RSA-4096",
-    panel_title: "Sync Engine Overview",
-    panel_status: "Ready",
-    row_1_label: "Pricing Engine",
-    row_1_val: "Margin + Commission + Rounding",
-    row_2_label: "Inventory Control",
-    row_2_val: "Safe Binary (0 or 1)",
-    row_3_label: "Variant Updates",
-    row_3_val: "Optimized Delta PUT",
-    row_4_label: "Rate Limit Handling",
-    row_4_val: "Retry-After Aware",
-    stat_1: "Auto token refresh",
-    stat_2: "Real stock protection",
-    stat_3: "Action Scheduler queue",
-    features_title: "Core Capabilities",
+    nav_how: "Workflow",
+    nav_specs: "Specs",
+    hero_title: 'Sell on Digikala <span class="title-accent">clearly, safely, and automatically</span>',
+    hero_sub:
+      "A dedicated WooCommerce plugin that handles pricing, stock status, variant mapping, and sales opportunity tracking for Digikala directly inside WordPress.",
+    cta_primary: "Explore features",
+    cta_dev: "Designed & built by Majidygh",
+    mock_title: "Store Sync Status",
+    mock_state: "Connected",
+    m1_k: "Linked products",
+    m1_v: "Color & size variants",
+    m2_k: "Pricing rule",
+    m2_v: "Floor margin + commission",
+    m3_k: "Submitted stock",
+    m3_v: "Safe binary 0 or 1",
+    m4_k: "Sales opportunity",
+    m4_v: "In store • Out on Digikala",
+    features_title: "What DigiCommerce handles for you",
     features_sub:
-      "Built for active WooCommerce stores that need accurate, low-error pricing and stock synchronization with Digikala.",
-    f1_title: "Smart Product & Variant Mapping",
-    f1_desc:
-      "Search the Digikala catalog by barcode, SKU, or title and map color/size WooCommerce variations to DKPC codes without guesswork.",
-    f2_title: "Advanced Pricing Rules",
-    f2_desc:
-      "Automatically calculate profit margin, Digikala commission, packaging costs, rounding, price floor/ceiling limits, and spike protection.",
-    f3_title: "Binary Inventory Management",
-    f3_desc:
-      "Sends only 0 or 1 to Digikala to hide real warehouse quantities. Pricing errors never block critical stock updates.",
-    f4_title: "Sales Opportunity Radar",
-    f4_desc:
-      "Spot products in stock on your store that are currently out of stock on Digikala and activate matching variants in one place.",
-    f5_title: "Real-Time & Scheduled Sync",
-    f5_desc:
-      "Instant updates on WooCommerce price changes or orders, backed by an Action Scheduler queue that respects API limits.",
-    f6_title: "RSA-4096 & Auto Token Refresh",
-    f6_desc:
-      "Decrypts verification codes with RSA-4096 and automatically refreshes access tokens every 50 minutes with zero manual re-login.",
-    workflow_title: "Simple 3-Step Workflow",
-    workflow_sub: "All daily operations live inside a clean, focused WordPress dashboard.",
-    s1_title: "Connect & Set Rules",
-    s1_desc:
-      "Configure API credentials, allowed or excluded categories, and your profit margin rules once in settings.",
-    s2_title: "Map & Spot Opportunities",
-    s2_desc:
-      "Link WooCommerce items to Digikala variants and review ready-to-list products from the opportunities radar.",
-    s3_title: "Automatic Sync",
-    s3_desc:
-      "For each DKP, the plugin fetches fresh competitor prices and sends only actual deltas in minimal requests.",
-    sec_tag: "Proprietary Build",
-    sec_title: "Public Showcase — Private Source",
-    sec_desc:
-      "This site exists strictly to introduce DigiCommerce features and high-level architecture. Plugin source code, security keys, and internal logic remain private and are never published here.",
+      "No clutter—focused on the everyday tasks that actually protect your margin and keep listings accurate.",
+    f1_t: "Fast product & variant mapping",
+    f1_d: "Search by barcode, SKU, or product title and link WooCommerce color/size variations directly to DKPC codes.",
+    f2_t: "Safe automated pricing",
+    f2_d: "Calculates commission, packaging, rounding, and floor/ceiling limits so items are never listed at a loss.",
+    f3_t: "Binary 0 / 1 inventory",
+    f3_d: "Sends only available or unavailable instead of real warehouse counts. Pricing issues never block stock updates.",
+    f4_t: "Sales opportunity radar",
+    f4_d: "A clear list of items in stock on your store that are currently out of stock on Digikala.",
+    f5_t: "Real-time & queued updates",
+    f5_d: "Price edits and new orders are queued immediately and delivered according to API rate limits.",
+    f6_t: "RSA auth & auto token refresh",
+    f6_d: "Decrypts verification codes with RSA-4096 and refreshes access tokens every 50 minutes automatically.",
+    how_title: "Three simple steps",
+    s1_t: "Connect Seller API",
+    s1_d: "Add your API credentials, allowed categories, and margin rules once in plugin settings.",
+    s2_t: "Link items & find opportunities",
+    s2_d: "Connect WooCommerce products to Digikala variants and review ready-to-activate gaps.",
+    s3_t: "Steady automatic sync",
+    s3_d: "Only actual price and stock changes are sent to Digikala in minimal requests.",
+    specs_title: "Technical specs & release status",
+    specs_desc:
+      "This site exists strictly to introduce DigiCommerce features and architecture. Plugin source code, security keys, and internal configuration stay private.",
+    specs_credit:
+      'Designed & built by <a href="https://github.com/Majidygh" target="_blank" rel="noopener">Majidygh</a>',
     sp1_k: "Platform",
-    sp1_v: "WordPress 6.0+ / WooCommerce",
-    sp2_k: "Architecture",
-    sp3_k: "Official API",
-    sp4_k: "Developer",
-    footer_rights: "Designed & built by Majidygh",
+    sp2_k: "Runtime",
+    sp3_k: "Connection",
+    sp4_k: "Designed & built by",
+    footer_by: "Designed & built by Majidygh",
+    footer_gh: "Majidygh on GitHub",
   },
 };
 
@@ -160,12 +126,16 @@ function applyLang(lang) {
       el.innerHTML = dict[key];
     }
   });
+
+  const idx = document.querySelectorAll(".step-idx");
+  const nums = lang === "fa" ? ["۱", "۲", "۳"] : ["1", "2", "3"];
+  idx.forEach((el, i) => {
+    if (nums[i]) el.textContent = nums[i];
+  });
 }
 
-const langToggle = document.getElementById("langToggle");
 let currentLang = "fa";
-
-langToggle.addEventListener("click", () => {
+document.getElementById("langToggle").addEventListener("click", () => {
   currentLang = currentLang === "fa" ? "en" : "fa";
   applyLang(currentLang);
 });
