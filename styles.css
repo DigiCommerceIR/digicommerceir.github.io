@@ -249,7 +249,9 @@ html[dir="ltr"] .pill-circle svg {
   border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 18px;
   padding: 1.35rem;
-  box-shadow: 0 22px 44px rgba(31, 51, 92, 0.16);
+  box-shadow:
+    0 24px 36px -14px rgba(31, 51, 92, 0.22),
+    0 6px 14px -4px rgba(72, 58, 38, 0.16);
   position: relative;
   z-index: 2;
 }
@@ -315,13 +317,7 @@ html[dir="ltr"] .pill-circle svg {
 }
 
 .wood-shelf {
-  height: 18px;
-  margin: -4px -10px 0;
-  border-radius: 6px;
-  background: linear-gradient(180deg, #dfcaa8 0%, var(--wood-top) 60%, var(--wood-edge) 100%);
-  box-shadow: 0 14px 24px rgba(102, 78, 46, 0.22);
-  position: relative;
-  z-index: 1;
+  display: none;
 }
 
 /* Content sections */
