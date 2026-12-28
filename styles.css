@@ -121,65 +121,15 @@ a {
   border-color: var(--cobalt);
 }
 
-/* Hero — sunlit sky-blue wall matching the reference photo */
+/* Hero — sunlit sky-blue editorial photograph matching the reference */
 .hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--sky-top) 0%, #c9daf0 55%, var(--sky-bottom) 100%);
-  padding: clamp(3.2rem, 6.5vw, 5.5rem) 0 clamp(3.5rem, 6vw, 5rem);
+  background:
+    linear-gradient(90deg, rgba(220, 231, 245, 0.36) 0%, rgba(220, 231, 245, 0.72) 55%, rgba(228, 238, 249, 0.88) 100%),
+    url("assets/hero-bg.jpg") center bottom / cover no-repeat;
+  padding: clamp(3.4rem, 7vw, 5.8rem) 0 clamp(3.8rem, 6.5vw, 5.4rem);
   border-bottom: 1px solid rgba(31, 51, 92, 0.08);
-}
-
-.hero-art {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-}
-
-/* Soft dappled sunlight shadows */
-.leaf-shadow {
-  position: absolute;
-  border-radius: 50%;
-  background: var(--leaf);
-  filter: blur(42px);
-}
-
-.leaf-1 {
-  width: 340px;
-  height: 220px;
-  top: -60px;
-  inset-inline-start: -80px;
-  transform: rotate(-18deg);
-}
-
-.leaf-2 {
-  width: 300px;
-  height: 190px;
-  bottom: 10px;
-  inset-inline-end: -60px;
-  transform: rotate(22deg);
-}
-
-.doodle {
-  position: absolute;
-  color: rgba(255, 255, 255, 0.5);
-  display: none;
-}
-
-.doodle-1 {
-  width: 58px;
-  height: 58px;
-  top: 42px;
-  inset-inline-end: 9%;
-  transform: rotate(10deg);
-}
-
-.doodle-2 {
-  width: 40px;
-  height: 40px;
-  bottom: 64px;
-  inset-inline-start: 6%;
 }
 
 .hero-inner {
@@ -533,6 +483,67 @@ html[dir="ltr"] .pill-circle svg {
   color: var(--cobalt-dark);
 }
 
+/* Plugin preview gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.shot-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 24px -14px rgba(31, 51, 92, 0.16);
+}
+
+.shot-frame {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--sky-top);
+  border-bottom: 1px solid var(--line);
+}
+
+.shot-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.shot-card:hover .shot-frame img {
+  transform: scale(1.03);
+}
+
+.shot-card figcaption {
+  padding: 1.15rem 1.2rem 1.25rem;
+}
+
+.shot-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.shot-card p {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+/* Focus ring for cobalt CTA */
+.pill-btn:focus-visible {
+  outline: 3px solid #7fa8e8;
+  outline-offset: 3px;
+}
+
 /* Footer */
 .site-footer {
   background: #eaf0f8;
@@ -572,6 +583,7 @@ html[dir="ltr"] .pill-circle svg {
   }
 
   .feature-grid,
+  .gallery-grid,
   .steps-list {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -583,6 +595,7 @@ html[dir="ltr"] .pill-circle svg {
   }
 
   .feature-grid,
+  .gallery-grid,
   .steps-list {
     grid-template-columns: 1fr;
   }
