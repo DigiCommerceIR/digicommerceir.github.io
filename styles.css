@@ -372,6 +372,79 @@ html[dir="ltr"] .pill-circle svg {
   color: var(--muted);
 }
 
+/* Visual gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.gallery-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px -14px rgba(31, 51, 92, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px -14px rgba(31, 51, 92, 0.28);
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.gallery-card figcaption {
+  padding: 0.9rem 1.05rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy);
+  border-top: 1px solid var(--line);
+}
+
+.guide-bar {
+  margin-top: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.15rem 1.35rem;
+}
+
+.guide-bar strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--navy);
+}
+
+.guide-bar span {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.pill-btn-sm {
+  font-size: 0.9rem;
+  padding: 0.42rem 1.1rem 0.42rem 0.48rem;
+}
+
+html[dir="ltr"] .pill-btn-sm {
+  padding: 0.42rem 0.48rem 0.42rem 1.1rem;
+}
+
 /* Steps */
 .steps-list {
   list-style: none;
@@ -524,6 +597,7 @@ html[dir="ltr"] .pill-circle svg {
   }
 
   .feature-grid,
+  .gallery-grid,
   .steps-list {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -535,6 +609,7 @@ html[dir="ltr"] .pill-circle svg {
   }
 
   .feature-grid,
+  .gallery-grid,
   .steps-list {
     grid-template-columns: 1fr;
   }
