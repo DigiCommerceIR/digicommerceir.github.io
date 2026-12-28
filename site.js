@@ -11,7 +11,7 @@ const I18N = {
     hero_desc:
       "دیجی‌کامرس مدیریت قیمت‌گذاری، کنترل موجودی، تطبیق کالا و رصد فرصت‌های فروش در پنل فروشندگان دیجی‌کالا را مستقیماً از داخل پیشخوان وردپرس خودکار می‌کند — سریع، ایمن و بدون نیاز به دخالت دستی.",
     cta_primary: "بررسی قابلیت‌ها",
-    cta_secondary: "توسعه توسط MotiKala",
+    cta_secondary: "توسعه توسط Majidygh",
     chip_1: "PHP 8.1+",
     chip_2: "سازگار با HPOS",
     chip_3: "موجودی باینری ۰/۱",
@@ -70,7 +70,7 @@ const I18N = {
     sp2_k: "معماری",
     sp3_k: "اتصال رسمی",
     sp4_k: "توسعه‌دهنده",
-    footer_rights: "طراحی و توسعه توسط MotiKala",
+    footer_rights: "طراحی و توسعه توسط Majidygh",
   },
   en: {
     dir: "ltr",
@@ -84,7 +84,7 @@ const I18N = {
     hero_desc:
       "DigiCommerce automates pricing, inventory control, variant mapping, and sales opportunity discovery for Digikala sellers right inside WordPress — fast, safe, and hands-off.",
     cta_primary: "Explore Features",
-    cta_secondary: "Built by MotiKala",
+    cta_secondary: "Built by Majidygh",
     chip_1: "PHP 8.1+",
     chip_2: "HPOS Ready",
     chip_3: "Binary Stock 0/1",
@@ -143,7 +143,7 @@ const I18N = {
     sp2_k: "Architecture",
     sp3_k: "Official API",
     sp4_k: "Developer",
-    footer_rights: "Designed & built by MotiKala",
+    footer_rights: "Designed & built by Majidygh",
   },
 };
 
