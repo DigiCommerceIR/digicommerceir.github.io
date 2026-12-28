@@ -479,61 +479,6 @@ html[dir="ltr"] .pill-circle svg {
   color: var(--cobalt-dark);
 }
 
-/* Plugin preview gallery */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.35rem;
-}
-
-.shot-card {
-  margin: 0;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  box-shadow: 0 10px 24px -14px rgba(31, 51, 92, 0.16);
-}
-
-.shot-frame {
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  background: var(--sky-top);
-  border-bottom: 1px solid var(--line);
-}
-
-.shot-frame img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.35s ease;
-}
-
-.shot-card:hover .shot-frame img {
-  transform: scale(1.03);
-}
-
-.shot-card figcaption {
-  padding: 1.15rem 1.2rem 1.25rem;
-}
-
-.shot-card h3 {
-  margin: 0 0 0.45rem;
-  font-size: 1.04rem;
-  font-weight: 800;
-  color: var(--navy);
-}
-
-.shot-card p {
-  margin: 0;
-  font-size: 0.91rem;
-  line-height: 1.75;
-  color: var(--muted);
-}
-
 /* Focus ring for cobalt CTA */
 .pill-btn:focus-visible {
   outline: 3px solid #7fa8e8;
@@ -579,7 +524,6 @@ html[dir="ltr"] .pill-circle svg {
   }
 
   .feature-grid,
-  .gallery-grid,
   .steps-list {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -591,7 +535,6 @@ html[dir="ltr"] .pill-circle svg {
   }
 
   .feature-grid,
-  .gallery-grid,
   .steps-list {
     grid-template-columns: 1fr;
   }
