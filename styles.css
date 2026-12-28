@@ -163,7 +163,8 @@ a {
 
 .doodle {
   position: absolute;
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.5);
+  display: none;
 }
 
 .doodle-1 {
@@ -201,8 +202,7 @@ a {
 .title-accent {
   display: block;
   margin-top: 0.25rem;
-  color: #ffffff;
-  text-shadow: 0 4px 18px rgba(31, 51, 92, 0.22);
+  color: var(--cobalt-dark);
 }
 
 .hero-sub {
@@ -215,8 +215,8 @@ a {
 .hairline {
   border: 0;
   height: 1px;
-  margin: 1.5rem 0;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+  margin: 1.4rem 0;
+  background: rgba(31, 51, 92, 0.14);
 }
 
 .hero-actions {
@@ -365,11 +365,11 @@ html[dir="ltr"] .pill-circle svg {
 }
 
 .wood-shelf {
-  height: 20px;
-  margin: -6px -14px 0;
-  border-radius: 5px;
-  background: linear-gradient(180deg, var(--wood-top) 0%, #c9a87f 65%, var(--wood-edge) 100%);
-  box-shadow: 0 18px 28px var(--wood-shadow);
+  height: 18px;
+  margin: -4px -10px 0;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #dfcaa8 0%, var(--wood-top) 60%, var(--wood-edge) 100%);
+  box-shadow: 0 14px 24px rgba(102, 78, 46, 0.22);
   position: relative;
   z-index: 1;
 }
